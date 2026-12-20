@@ -40,7 +40,7 @@ I enjoy bridging the gap between business needs and technology: understanding pr
 By heart, I'm also a software builder who develops apps in my free time, explores new technologies, and enjoys reading product and business case studies. I believe the best solutions come from combining business understanding, analytical thinking, and technical curiosity.
 
 <br clear="right" />
-
+<!-- 
 ## 💼 Experience
 
 **Programmer** · *February 2022 – Present*
@@ -61,7 +61,7 @@ I work across business analysis, functional delivery, and data analytics — col
 - **Agile with Atlassian Jira**  
   Coursera · January 2025
 
----
+--- -->
 
 ## 🧩 Skills
 
