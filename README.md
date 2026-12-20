@@ -40,14 +40,14 @@ I enjoy bridging the gap between business needs and technology: understanding pr
 By heart, I'm also a software builder who develops apps in my free time, explores new technologies, and enjoys reading product and business case studies. I believe the best solutions come from combining business understanding, analytical thinking, and technical curiosity.
 
 <br clear="right" />
-<!-- 
-## 💼 Experience
+
+<!-- ## 💼 Experience
 
 **Programmer** · *February 2022 – Present*
 
-I work across business analysis, functional delivery, and data analytics — collaborating with stakeholders and development teams to understand requirements, clarify workflows, and support solutions from discovery through validation. My work includes translating business needs into actionable documentation and user stories, supporting UAT and release readiness, and using SQL and Power BI to improve visibility into operational KPIs. I have also contributed to web applications used by approximately 2,000 users and supported product walkthroughs and adoption.
+I work across business analysis, functional delivery, and data analytics — collaborating with stakeholders and development teams to understand requirements, clarify workflows, and support solutions from discovery through validation. My work includes translating business needs into actionable documentation and user stories, supporting UAT and release readiness, and using SQL and Power BI to improve visibility into operational KPIs. I have also contributed to web applications used by approximately 2,000 users and supported product walkthroughs and adoption. -->
 
-## 🎓 Education & Certifications
+<!-- ## 🎓 Education & Certifications
 
 - **B.Tech, Computer Science & Engineering**  
   Dr. B.C. Roy Engineering College (MAKAUT) · 2018–2022
@@ -59,9 +59,9 @@ I work across business analysis, functional delivery, and data analytics — col
   Udemy · August 2024
 
 - **Agile with Atlassian Jira**  
-  Coursera · January 2025
+  Coursera · January 2025 -->
 
---- -->
+---
 
 ## 🧩 Skills
 
