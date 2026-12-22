@@ -176,6 +176,6 @@ Always happy to chat about business analysis, process improvement, data, dashboa
 
 *"Fix your mindset, and it will fix your life!"*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D95,50:007ba7,100:007ba7&height=140&section=footer%22%20alt=%22Navy-to-rose%20footer%20wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007ba7,100:3538bb&height=140&section=footer&reversal=true" width="100%" />
 
 </div>
