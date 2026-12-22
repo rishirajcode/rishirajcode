@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Hi%2C%20I%20am%20Rishi&fontSize=56&fontAlignY=38"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:007ba7,100:3538bb&height=230&section=header&text=Hi%2C%20I%20am%20Rishi&fontSize=56&fontAlignY=38&fontColor=ffffff"
     alt="Hi, I am Rishi"
     width="100%"
   />
@@ -11,7 +11,7 @@
 
   <p>
     <a href="https://rishirajcode.in">
-      <img src="https://img.shields.io/badge/Website-rishirajcode.in-ff5f6d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+      <img src="https://img.shields.io/badge/Website-rishirajcode.in-eb7400?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
     </a>
     <a href="https://www.linkedin.com/in/rishirajcode/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -20,11 +20,11 @@
       <img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
     </a>
     <a href="mailto:contactrishi.code@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-Say%20hi-e44231?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=rishirajcode&label=Profile%20views&color=ff5f6d&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rishirajcode&label=Profile%20views&color=007ba7&style=flat-square" alt="Profile views" />
 </div>
 
 ---
@@ -176,6 +176,6 @@ Always happy to chat about business analysis, process improvement, data, dashboa
 
 *"Fix your mindset, and it will fix your life!"*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:172554,100:312E81&height=140&section=footer" alt="Navy-to-indigo footer wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D95,50:007ba7,100:007ba7&height=140&section=footer%22%20alt=%22Navy-to-rose%20footer%20wave" width="100%" />
 
 </div>
